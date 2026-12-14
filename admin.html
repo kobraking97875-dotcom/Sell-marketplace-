@@ -15,7 +15,7 @@
 </main>
 <script>
 const SUPABASE_URL='https://wbvzcfetymjntgqgzstp.supabase.co';
-const SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJIUzI1NiIsInR5cCI6ImFub24iLCJpYXQiOjE3OTcyNTAyMjksImV4cCI6MjExMjgyNjIyOX0.wdZzpA9Mw1b-kA5QlfgVsz_ULamyyHe1OqavmxK2jFQ';
+const SUPABASE_ANON_KEY='sb_publishable_ocbSPJJCOMzuOPvm6-d15g_P4pFqYVg';
 const OWNER_EMAIL='tubemoviessupport.com@gmail.com';
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);let ads=[],filter='pending';
 const $=id=>document.getElementById(id);const safePhoto=v=>{try{const u=new URL(String(v));return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}};const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
