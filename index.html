@@ -14,8 +14,8 @@
 <footer><div class="footer-brand"><span class="brand-icon">i</span><strong>india.com</strong><p>Closer to home.</p></div><div><b>EXPLORE</b><a href="#">Properties</a><a href="#">Vehicles</a><a href="#">Services</a></div><div><b>COMPANY</b><a href="#">About Us</a><a href="#">Help Center</a><a href="mailto:support@india.com">Contact</a></div><div class="reach"><b>REACH US</b><a href="mailto:support@india.com">support@india.com</a></div><small class="copyright">© 2026 india.com Marketplace. All rights reserved.</small></footer>
 <div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="drawer" id="drawer"><button class="close-drawer" id="closeDrawer">×</button><p>EXPLORE INDIA.COM</p><h2>Find it here.<br>Post it here.</h2><p>Browse local finds or post your own.</p><a href="mailto:support@india.com">Help Center</a><a href="#">India Blog</a><a href="#">Services for You</a><button class="post-btn" onclick="location.href='post.html'">＋ Post an Ad</button></aside>
 <script>
-const SUPABASE_URL='YOUR_SUPABASE_PROJECT_URL';
-const SUPABASE_ANON_KEY='YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY';
+const SUPABASE_URL='https://wbvzcfetymjntgqgzstp.supabase.co';
+const SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndidnpjZmV0eW1qbnRncWd6c3RwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyNTAyMjksImV4cCI6MjExMjgyNjIyOX0.wdZzpA9Mw1b-kA5QlfgVsz_ULamyyHe1OqavmxK2jFQ';
 let db=null,allAds=[];
 if(window.supabase&&SUPABASE_URL.startsWith('https://')&&!SUPABASE_URL.includes('YOUR_'))db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
 const grid=document.getElementById('adsGrid');
